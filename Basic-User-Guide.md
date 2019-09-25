@@ -1,4 +1,4 @@
-### Instructions on how to use the world sharing system
+### Instructions on how to upload/download worlds
 If you think you might need help later or have poor memory, keep this document open while you're busy doing stuff. If you somehow have any questions, feel free to DM me.
 
 The small prerequesite to uploading worlds and using this entire system is to have a Github account, so I can add you as a collaborator.
