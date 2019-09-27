@@ -15,9 +15,13 @@ Github will now take a second(a while) to upload the world. As far as I can tell
 ## Downloading Worlds
 To actually make use of a world file, you'll have to download it from this Github repository.
 
+*******maybe doesn't work********
 Find the most recent version of the world and click it. I think Github adds the most recent files to the top of the file list, but just in case, you should use the upload dates of the files to find it.
 
 There should be a Download button: Obviously, hit it to download the world. Don't bother deleting the file or anything else fancy, I'll take care of that.
+*****end of things that may or may not work******
+
+*you could try downloading the entire repository for now, but I'll try to come up with a fix later*
 
 Add the World folder you just downloaded to the Saves directory in your Minecraft folder. For zipped worlds, don't forget to unzip the file beforehand. If you boot up Minecraft, then, Viola(a large string instrument) it should show up as a world! Now you can mess around in it to your heart's content.
 
