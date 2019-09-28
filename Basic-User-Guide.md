@@ -3,6 +3,8 @@ If you think you might need help later or have poor memory, keep this document o
 
 The small prerequesite to uploading worlds and using this entire system is to have a Github account, so I can add you as a collaborator.
 
+### Remember: for some hitherto unknown reason, this process does NOT bring over your carried items when you download a world. Make sure to put all of your items in a chest before logging off a world!
+
 ## Uploading Worlds
 After every session on the world, whether it be on the server or clientside, you'll want to upload the world file so other people can see and interact with your changes.
 
@@ -15,14 +17,12 @@ Github will now take a second(a while) to upload the world. As far as I can tell
 ## Downloading Worlds
 To actually make use of a world file, you'll have to download it from this Github repository.
 
-*******maybe doesn't work********
-Find the most recent version of the world and click it. I think Github adds the most recent files to the top of the file list, but just in case, you should use the upload dates of the files to find it.
+Find the folder containing the most recent world/the world you want to download, then click on its name to send you to a screen displaying all of the files stored in the folder. Copy the URL link to this page, from the search bar of your browser.
 
-There should be a Download button: Obviously, hit it to download the world. Don't bother deleting the file or anything else fancy, I'll take care of that.
-*****end of things that may or may not work******
+For simplicity's sake at the cost of speed, this next step will use the Web-hosted DownGit, link here: https://minhaskamal.github.io/DownGit/#/home
 
-*you could try downloading the entire repository for now, but I'll try to come up with a fix later*
+Paste the link to the world folder into the bar, then hit download. After a delay of ~1 minute, the site will download the files as a zipped folder to your computer.
 
-Add the World folder you just downloaded to the Saves directory in your Minecraft folder. For zipped worlds, don't forget to unzip the file beforehand. If you boot up Minecraft, then, Viola(a large string instrument) it should show up as a world! Now you can mess around in it to your heart's content.
+Unzip and add the World folder you just downloaded to the Saves directory in your Minecraft folder. If you boot up Minecraft, then, Viola(a large string instrument) it should show up as a world! Now you can mess around in it to your heart's content.
 
 For advanced things like adding backups/world states or taking over admin duties from poor Chris, read the advanced guide. And remember, if you have any questions, DM me.
